@@ -1,0 +1,5 @@
+{
+  "name": "Hệ thống Quản lý Sản xuất (MES Lite)",
+  "description": "Ứng dụng quản lý lệnh sản xuất, giao việc hàng ngày, định mức nguyên liệu (BOM) và báo cáo tồn kho.",
+  "requestFramePermissions": []
+}
